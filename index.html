@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGE VERIFIER</title>
+    <link rel="shortcut icon" href="grupo-de-idade.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/idade.css">
+</head>
+<body>
+    <header>
+        <h1>AGE VERIFIER</h1>
+    </header>
+
+    <main>
+        <section>
+            <div>
+              <p>Year of Birth</p>
+              <input type="number" class="year" name="txtyear" id="txtyear" min="0">
+               <p>Sex:
+                    <input type="radio" name="radsex" id="masc" checked>
+                    <label for="masc">Masculine</label>
+
+                    <input type="radio" name="radsex" id="fem">
+                    <label for="fem">Feminine</label>
+                </p>
+                <p>
+                    <input type="button" class="button" value="To Check" onclick="tocheck()">
+                </p>
+            </div>
+
+            <div id="res">
+               <span>Fill in details above to see the results!</span>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy;Leandro Lopes - 2026.
+    </footer>
+
+    <script src="JavaScript/idade.js"></script>
+</body>
+</html>

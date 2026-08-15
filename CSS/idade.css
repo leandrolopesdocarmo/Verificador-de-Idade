@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: rgb(86, 87, 87);
+    font: normal 18pt arial;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header{
+    color: aliceblue;
+    text-align: center;
+}
+
+section{
+    background-color: rgba(160, 161, 161, 0.83);
+    border-radius: 20px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.466);
+}
+
+.year{
+    border: none;
+    width: 50%;
+    height: 30px;
+    border-radius: 20px;
+
+}
+
+.button{
+    background-color: blue;
+    color: aliceblue;
+    padding: 8px;
+    font-weight: 600;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover{
+    background-color: green;
+    color: aliceblue;
+}
+
+div {
+    text-align: center;
+    padding: 8px;
+    margin-bottom: 30px;
+}
+
+
+
+footer{
+    color: aliceblue;
+    text-align: center;
+    font-style: italic;
+
+}
