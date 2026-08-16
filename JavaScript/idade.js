@@ -50,7 +50,7 @@ function tocheck(){
             }else{img.setAttribute('src', 'imagem/MeiaIdade-F.png')}
         }else{
             // Elderly
-            if (gender == 'Man'){ img.setAttribute('src', 'imagem/idoso-M.png')
+            if (gender == 'Man'){ img.setAttribute('src', 'imagem/Idoso-M.png')
             }else{img.setAttribute('src', 'imagem/idoso-F.png')}
         }
 
